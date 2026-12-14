@@ -1,0 +1,103 @@
+// ---------- Tokens ----------
+$green:#14472b; $green-2:#1f6b3a; $cream:#f7f4e9; $mint:#e8efe1; $gold:#f2b632;
+$ink:#1c2a20; $muted:#5e6b62; $line:#dfe5d6;
+$radius:16px; $font:'Hind Siliguri',sans-serif;
+
+@mixin up($bp){ @media (min-width:$bp){ @content; } }
+@mixin down($bp){ @media (max-width:$bp - .02){ @content; } }
+
+// ---------- Base ----------
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:$font;color:$ink;background:#fff;line-height:1.7}
+h1,h2,h3,h4{font-weight:700;line-height:1.25;color:$green}
+h2{font-size:clamp(1.7rem,3.2vw,2.5rem);margin-bottom:.6rem}
+p{color:$muted}
+a{text-decoration:none}
+:focus-visible{outline:3px solid $gold;outline-offset:2px}
+.ph{background-color:$mint;background-size:cover;background-position:center}
+
+.section{padding:5rem 0;@include down(768px){padding:3.2rem 0}
+  &-cream{background:$cream} &-mint{background:$mint}
+  &-dark{background:$green;color:#fff;h2{color:#fff} p{color:rgba(#fff,.8)} .eyebrow{color:$gold;&::before{background:$gold}}}}
+.eyebrow{display:inline-flex;align-items:center;gap:.6rem;color:$green-2;font-weight:600;margin-bottom:.5rem;
+  &::before{content:"";width:26px;height:2px;background:$green-2}}
+.head p{max-width:560px}
+
+// ---------- Buttons ----------
+.btn{font-weight:600;border-radius:10px;padding:.65rem 1.2rem;display:inline-flex;align-items:center;gap:.5rem;transition:.2s}
+.btn-brand{background:$green;color:#fff;&:hover{background:$green-2;color:#fff}}
+.btn-gold{background:$gold;color:$green;&:hover{background:darken($gold,6%);color:$green}}
+.btn-outline-brand{border:1.5px solid $green;color:$green;background:#fff;&:hover{background:$green;color:#fff}}
+.btn-light-outline{background:#fff;color:$green;border:1px solid $line;&:hover{background:$mint}}
+.link-arrow{color:$green;font-weight:600;font-size:.95rem;&:hover{color:$green-2;i{transform:translateX(4px)}} i{display:inline-block;transition:.2s}}
+
+// ---------- Header ----------
+.topbar{background:$green;color:#fff;font-size:.82rem;padding:.35rem 0}
+.site-nav{background:#fff;padding:.7rem 0;transition:box-shadow .3s;&.scrolled{box-shadow:0 6px 20px rgba(0,0,0,.08)}
+  .nav-link{color:$ink;font-weight:500;padding:.5rem 1rem;&:hover,&.active{color:$green-2}}}
+.brand{display:flex;align-items:center;gap:.7rem;color:$green;font-weight:700;line-height:1.1;
+  small{display:block;font-size:.68rem;font-weight:500;color:$muted}
+  &-light{color:#fff;small{color:rgba(#fff,.7)}}}
+.brand-mark{width:42px;height:42px;border-radius:12px;background:$green;color:$gold;display:grid;place-items:center;font-size:1.3rem}
+.brand-light .brand-mark{background:$gold;color:$green}
+
+// ---------- Hero ----------
+.hero{background:$cream;padding:3.5rem 0 4rem;
+  h1{font-size:clamp(2.4rem,5.5vw,4.2rem);margin:1rem 0 1.2rem}
+  .lead{max-width:480px;font-size:1.1rem;margin-bottom:1.6rem}
+  .tag{display:inline-flex;gap:.5rem;align-items:center;background:#fff;border:1px solid $line;border-radius:30px;padding:.3rem .9rem;font-size:.88rem;color:$green-2}
+  &-note{margin-top:1.4rem;font-size:.9rem}
+  &-img{height:clamp(300px,42vw,500px);border-radius:24px;position:relative;overflow:hidden}
+  &-card{position:absolute;left:1rem;right:1rem;bottom:1rem;background:#fff;border-radius:14px;padding:.9rem 1.1rem;display:flex;gap:.8rem;align-items:center;
+    i{color:$green-2;font-size:1.4rem} small{display:block;color:$muted}}}
+.trust{background:#fff;border-bottom:1px solid $line;padding:1.1rem 0;font-weight:600;color:$green;i{margin-right:.5rem;color:$green-2}}
+
+// ---------- Cards ----------
+.card-x{background:#fff;border:1px solid $line;border-radius:$radius;overflow:hidden;height:100%;transition:transform .25s,box-shadow .25s;
+  &:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(20,71,43,.12)}}
+.card-img{height:220px}
+.card-body-x{padding:1.3rem;h3{font-size:1.25rem;margin:.2rem 0 .5rem} p{font-size:.95rem}}
+.muted{color:$muted}
+.bag-wrap{height:220px;background:$mint;position:relative;display:grid;place-items:center}
+.grain{position:absolute;left:8%;bottom:14%;width:80px;height:80px;border-radius:50%;background:radial-gradient(circle,#d9b46a,#a97f2f)}
+.bag{background:#fff;width:130px;padding:1rem .6rem;text-align:center;border-radius:10px;transform:rotate(7deg);box-shadow:0 10px 24px rgba(0,0,0,.15);
+  display:flex;flex-direction:column;gap:.1rem;color:$green;i{color:$green-2;font-size:1.3rem} small{font-size:.6rem}
+  span{background:$green;color:#fff;border-radius:6px;font-size:.8rem;padding:.1rem .4rem;margin-top:.4rem}}
+.notice{background:#fbf1d4;border-radius:10px;padding:.8rem 1rem;margin-top:1.5rem;font-size:.88rem;color:#6b5513}
+
+// ---------- Content blocks ----------
+.photo{height:420px;border-radius:20px;&.wide{height:360px}}
+.checks{list-style:none;padding:0;margin:1.3rem 0;li{display:flex;gap:.6rem;margin-bottom:.5rem;i{color:$green-2}}}
+.steps{list-style:none;padding:0;margin:0;li{display:flex;gap:1rem;padding:1rem 0;border-bottom:1px solid $line;&:last-child{border:0}
+  span{font-weight:700;font-size:1.4rem;color:$green-2;min-width:42px} h4{font-size:1.15rem;margin:0} p{margin:0;font-size:.92rem}}}
+.audience{background:#fff;border-radius:$radius;padding:1.7rem;height:100%;i{font-size:1.6rem;color:$green-2}
+  h3{font-size:1.2rem;margin:.8rem 0 .4rem}}
+.dealer-steps b{display:block;color:$gold;font-size:1.3rem}
+.dealer-steps div{color:#fff;font-size:.92rem}
+
+// ---------- FAQ ----------
+.faq .accordion-item{border:0;border-bottom:1px solid $line;background:transparent}
+.faq .accordion-button{background:transparent;font-weight:600;color:$green;font-size:1.05rem;padding:1.1rem 0;box-shadow:none;
+  &:not(.collapsed){color:$green-2;background:transparent}}
+.faq .accordion-body{padding:0 0 1.2rem;color:$muted}
+
+// ---------- Contact ----------
+.contact-box{background:$mint;border-radius:$radius;padding:1.5rem;h4{font-size:1.15rem} li{margin-top:.5rem;i{color:$green-2;margin-right:.4rem}}}
+.form-card{background:$cream;border:1px solid $line;border-radius:20px;padding:1.8rem;h3{font-size:1.3rem;margin-bottom:1.2rem}
+  .form-control,.form-select{border-radius:10px;border-color:$line;padding:.6rem .8rem;&:focus{border-color:$green-2;box-shadow:0 0 0 .2rem rgba($green-2,.15)}}
+  .form-label{font-size:.9rem;font-weight:600;margin-bottom:.25rem}
+  .is-invalid{border-color:#c0392b}}
+#formMsg{&.ok{color:$green-2;font-weight:600} &.err{color:#c0392b}}
+
+// ---------- Footer ----------
+.footer{background:$green;color:rgba(#fff,.8);padding:3.5rem 0 1.5rem;
+  h5{color:#fff;font-size:1.05rem;margin-bottom:1rem} a:not(.brand){display:block;color:rgba(#fff,.8);margin-bottom:.4rem;&:hover{color:$gold}}
+  p{color:rgba(#fff,.75);max-width:340px} .copy{border-top:1px solid rgba(#fff,.15);margin-top:2rem;padding-top:1rem;font-size:.85rem}}
+
+// ---------- Owl ----------
+.owl-carousel .owl-stage{display:flex}
+.owl-carousel .owl-item{display:flex;.card-x{width:100%}}
+.owl-theme .owl-dots .owl-dot span{background:$line;width:9px;height:9px}
+.owl-theme .owl-dots .owl-dot.active span{background:$green}
+.cards-carousel{&:not(.owl-loaded){display:flex;gap:1.5rem;> *{flex:1}}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
