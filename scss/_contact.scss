@@ -1,0 +1,77 @@
+@use "variable" as *;
+
+
+
+
+// ---------- Content blocks ----------
+.photo {
+  height: 420px;
+  border-radius: 20px;
+  &.wide {
+    height: 360px;
+  }
+}
+.checks {
+  list-style: none;
+  padding: 0;
+  margin: 1.3rem 0;
+  li {
+    display: flex;
+    gap: 0.6rem;
+    margin-bottom: 0.5rem;
+    i {
+      color: $green-2;
+    }
+  }
+}
+.steps {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  li {
+    display: flex;
+    gap: 1rem;
+    padding: 1rem 0;
+    border-bottom: 1px solid $line;
+    &:last-child {
+      border: 0;
+    }
+    span {
+      font-weight: 700;
+      font-size: 1.4rem;
+      color: $green-2;
+      min-width: 42px;
+    }
+    h4 {
+      font-size: 1.15rem;
+      margin: 0;
+    }
+    p {
+      margin: 0;
+      font-size: 0.92rem;
+    }
+  }
+}
+.audience {
+  background: #fff;
+  border-radius: $radius;
+  padding: 1.7rem;
+  height: 100%;
+  i {
+    font-size: 1.6rem;
+    color: $green-2;
+  }
+  h3 {
+    font-size: 1.2rem;
+    margin: 0.8rem 0 0.4rem;
+  }
+}
+.dealer-steps b {
+  display: block;
+  color: $gold;
+  font-size: 1.3rem;
+}
+.dealer-steps div {
+  color: #fff;
+  font-size: 0.92rem;
+}

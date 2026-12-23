@@ -1,0 +1,61 @@
+@use "variable" as *;
+
+
+// ---------- Header ----------
+.topbar {
+  background: $green;
+  color: #fff;
+  font-size: 0.82rem;
+  padding: 0.35rem 0;
+}
+.site-nav {
+  background: #fff;
+  padding: 0.7rem 0;
+  transition: box-shadow 0.3s;
+  &.scrolled {
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  }
+  .nav-link {
+    color: $ink;
+    font-weight: 500;
+    padding: 0.5rem 1rem;
+    &:hover,
+    &.active {
+      color: $green-2;
+    }
+  }
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  color: $green;
+  font-weight: 700;
+  line-height: 1.1;
+  small {
+    display: block;
+    font-size: 0.68rem;
+    font-weight: 500;
+    color: $muted;
+  }
+  &-light {
+    color: #fff;
+    small {
+      color: rgba(#fff, 0.7);
+    }
+  }
+}
+.brand-mark {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: $green;
+  color: $gold;
+  display: grid;
+  place-items: center;
+  font-size: 1.3rem;
+}
+.brand-light .brand-mark {
+  background: $gold;
+  color: $green;
+}

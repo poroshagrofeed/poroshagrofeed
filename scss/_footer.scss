@@ -1,0 +1,33 @@
+@use "variable" as *;
+
+
+
+// ---------- Footer ----------
+.footer {
+  background: $green;
+  color: rgba(#fff, 0.8);
+  padding: 3.5rem 0 1.5rem;
+  h5 {
+    color: #fff;
+    font-size: 1.05rem;
+    margin-bottom: 1rem;
+  }
+  a:not(.brand) {
+    display: block;
+    color: rgba(#fff, 0.8);
+    margin-bottom: 0.4rem;
+    &:hover {
+      color: $gold;
+    }
+  }
+  p {
+    color: rgba(#fff, 0.75);
+    max-width: 340px;
+  }
+  .copy {
+    border-top: 1px solid rgba(#fff, 0.15);
+    margin-top: 2rem;
+    padding-top: 1rem;
+    font-size: 0.85rem;
+  }
+}

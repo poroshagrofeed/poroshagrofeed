@@ -1,0 +1,87 @@
+@use "variable" as *;
+
+
+
+// ---------- Cards ----------
+.card-x {
+  background: #fff;
+  border: 1px solid $line;
+  border-radius: $radius;
+  overflow: hidden;
+  height: 100%;
+  transition:
+    transform 0.25s,
+    box-shadow 0.25s;
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 30px rgba(20, 71, 43, 0.12);
+  }
+}
+.card-img {
+  height: 220px;
+}
+.card-body-x {
+  padding: 1.3rem;
+  h3 {
+    font-size: 1.25rem;
+    margin: 0.2rem 0 0.5rem;
+  }
+  p {
+    font-size: 0.95rem;
+  }
+}
+.muted {
+  color: $muted;
+}
+.bag-wrap {
+  height: 220px;
+  background: $mint;
+  position: relative;
+  display: grid;
+  place-items: center;
+}
+.grain {
+  position: absolute;
+  left: 8%;
+  bottom: 14%;
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #d9b46a, #a97f2f);
+}
+.bag {
+  background: #fff;
+  width: 130px;
+  padding: 1rem 0.6rem;
+  text-align: center;
+  border-radius: 10px;
+  transform: rotate(7deg);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.15);
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+  color: $green;
+  i {
+    color: $green-2;
+    font-size: 1.3rem;
+  }
+  small {
+    font-size: 0.6rem;
+  }
+  span {
+    background: $green;
+    color: #fff;
+    border-radius: 6px;
+    font-size: 0.8rem;
+    padding: 0.1rem 0.4rem;
+    margin-top: 0.4rem;
+  }
+}
+.notice {
+  background: #fbf1d4;
+  border-radius: 10px;
+  padding: 0.8rem 1rem;
+  margin-top: 1.5rem;
+  font-size: 0.88rem;
+  color: #6b5513;
+}

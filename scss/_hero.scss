@@ -1,0 +1,68 @@
+@use 'variable' as *;
+
+// ---------- Hero ----------
+.hero {
+  background: $cream;
+  padding: 3.5rem 0 4rem;
+  h1 {
+    font-size: clamp(2.4rem, 5.5vw, 4.2rem);
+    margin: 1rem 0 1.2rem;
+  }
+  .lead {
+    max-width: 480px;
+    font-size: 1.1rem;
+    margin-bottom: 1.6rem;
+  }
+  .tag {
+    display: inline-flex;
+    gap: 0.5rem;
+    align-items: center;
+    background: #fff;
+    border: 1px solid $line;
+    border-radius: 30px;
+    padding: 0.3rem 0.9rem;
+    font-size: 0.88rem;
+    color: $green-2;
+  }
+  &-note {
+    margin-top: 1.4rem;
+    font-size: 0.9rem;
+  }
+  &-img {
+    height: clamp(300px, 42vw, 500px);
+    border-radius: 24px;
+    position: relative;
+    overflow: hidden;
+  }
+  &-card {
+    position: absolute;
+    left: 1rem;
+    right: 1rem;
+    bottom: 1rem;
+    background: #fff;
+    border-radius: 14px;
+    padding: 0.9rem 1.1rem;
+    display: flex;
+    gap: 0.8rem;
+    align-items: center;
+    i {
+      color: $green-2;
+      font-size: 1.4rem;
+    }
+    small {
+      display: block;
+      color: $muted;
+    }
+  }
+}
+.trust {
+  background: #fff;
+  border-bottom: 1px solid $line;
+  padding: 1.1rem 0;
+  font-weight: 600;
+  color: $green;
+  i {
+    margin-right: 0.5rem;
+    color: $green-2;
+  }
+}
